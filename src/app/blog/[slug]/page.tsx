@@ -61,6 +61,28 @@ export default async function NewsPostPage(props: PageProps<"/blog/[slug]">) {
               <p key={i}>{paragraph}</p>
             ))}
           </div>
+
+          {post.sources && post.sources.length > 0 && (
+            <aside className="mt-12 border-t border-line pt-6">
+              <h2 className="text-sm font-semibold uppercase tracking-wider text-subtle">
+                Sources
+              </h2>
+              <ul className="mt-4 space-y-2">
+                {post.sources.map((source) => (
+                  <li key={source.url}>
+                    <a
+                      href={source.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-accent underline-offset-4 hover:text-accent-strong hover:underline"
+                    >
+                      {source.title} ↗
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </aside>
+          )}
         </article>
 
         {more.length > 0 && (

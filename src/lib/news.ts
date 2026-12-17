@@ -3,6 +3,9 @@
 // (/blog/<slug>), so keep it lowercase with dashes and make it unique.
 // Write the body as paragraphs separated by a blank line.
 //
+// Add `sources` with links to the original reports so readers can check
+// them. They appear at the end of the story.
+//
 // Set `category` to "Education", "Politics" or "Culture" to make the story
 // appear in that section on the homepage.
 
@@ -18,9 +21,190 @@ export type NewsPost = {
   date: string; // YYYY-MM-DD
   author: string;
   body: string;
+  sources?: { title: string; url: string }[];
 };
 
 export const news: NewsPost[] = [
+  {
+    slug: "mangaluru-roundup-november-december-2026",
+    title: "Mangaluru round-up: Deloitte office, data centre site, Konkani music marathon and Namma Run",
+    summary:
+      "The main city stories from late October to mid-December 2026, and what is coming up before Christmas.",
+    category: "City",
+    date: "2026-12-17",
+    author: "Mangalore Daily Desk",
+    body: `Here are some of the stories that made news in Mangaluru over the past few weeks.
+
+Deloitte opened an office in Mangaluru on 25 November 2026 with about 250 professionals, and has said it plans to grow to more than 1,000 people within two years. It is one of the biggest new employers to come to the city's IT sector in recent years.
+
+On the same day, Karnataka IT and BT Minister Priyank Kharge inspected a 49-acre site near Tannirbhavi that has been proposed for a sustainable data centre.
+
+On 3 November, Goa Chief Minister Pramod Sawant opened the World Konkani Music Mega Convention at Mangaluru Town Hall by playing the gumot at 6 am. The event was a Guinness World Records attempt at the longest singing marathon.
+
+Karnataka Bank, which was founded in Mangaluru in 1924 and still has its headquarters at Kankanady, marked 102 years this year.
+
+Christmas season is in full swing. Advent began on 29 November, and celebrations build up to Kuswar Day on 24 December. On 7 December, RM Productions hosted "Jingle & Jam 2026" at The Grand Bay, with Rhythm Mates, Stringfisher and Blue Brass Band Badyar.
+
+Coming up: Namma Run Mangalore 2026 is on Sunday, 20 December, at the Canara High School Association grounds on ASR Pai Road. It has a family run, fun runs and timed 5K and 10K races, with ₹1 lakh in prize money.`,
+    sources: [
+      { title: "Mangalore Diary: city news and events", url: "https://mangalorediary.in/" },
+      {
+        title: "Mangalore Diary: Namma Run Mangalore 2026",
+        url: "https://mangalorediary.in/event/namma-run-mangalore-2026-family-run-fun-runs-timed-5k-and-10k-races",
+      },
+      {
+        title: "Daijiworld: 'Jingle & Jam 2026' brings musical Christmas celebration to Mangaluru",
+        url: "https://daijiworld.com/news/newsDisplay?newsID=1337341",
+      },
+    ],
+  },
+  {
+    slug: "alvas-vidyarthisiri-2027-nagabharana-to-inaugurate",
+    title: "Alva's Vidyarthisiri 2027: T S Nagabharana to open students' literary meet",
+    summary:
+      "Alva's Central School student Vishnupriya will preside over the one-day students' conference at Vidyagiri on 8 January.",
+    category: "Education",
+    date: "2026-12-12",
+    author: "Mangalore Daily Desk",
+    body: `Alva's Vidyarthisiri 2027, the students' literary and cultural conference run by Alva's Education Foundation, will be held on 8 January 2027 at the Na. D'Souza Auditorium, Palace Ground, Vidyagiri, in Moodubidire.
+
+The conference will be presided over by a student: Vishnupriya of Alva's Central School. Kannada actor and director T S Nagabharana will inaugurate it, and Radhesh Tholpady will give a special lecture for senior participants.
+
+The day includes a student seminar called "Baalaprapancha", a student poetry session, an acting-song programme and an interaction on child awareness, along with storytelling, Gamaka, group singing and dance. Students from Udupi, Dakshina Kannada and Kasaragod districts are expected to take part.
+
+This year's Alva's Vidyarthisiri Awards go to Ratnamanasa, Ujire, for supporting students; Sri Durga Children's Theatre Group, Kateel, for children's theatre; Nirmala, Surathkal, for children's literature; and Anvesh Ambekallu for student talent.
+
+Vidyarthisiri is part of the five-day Alva's Nudisiri-Virasat festival, which runs from 6 to 10 January.`,
+    sources: [
+      {
+        title: "Udayavani: T S Nagabharana to inaugurate Alva's Vidyarthisiri-2027 literary conference",
+        url: "https://udayavani.com/karnataka/moodbidri-t-s-nagabharana-to-inaugurate-alvas-vidyarthisiri-2027-literary-conference-982887?lang=en",
+      },
+    ],
+  },
+  {
+    slug: "alvas-nudisiri-virasat-2027-registration-open",
+    title: "Alva's Nudisiri-Virasat 2027: delegate registration is open",
+    summary:
+      "The five-day literary and cultural festival returns to Moodubidire from 6 to 10 January. Delegates pay ₹500 for stay and food.",
+    category: "Education",
+    date: "2026-12-06",
+    author: "Mangalore Daily Desk",
+    body: `Registration has opened for delegates to Alva's Nudisiri-Virasat 2027, which will be held at the Vidyagiri campus in Moodubidire from 6 to 10 January 2027.
+
+This edition brings together the 17th Alva's Nudisiri and the 31st Alva's Virasat. The theme is "Kannada Manassu, Bhavishyada Kanasu" (Kannada mind, dream of the future), with a focus on young people and on bringing science and technology together with the Kannada language.
+
+Delegates who want accommodation and food for all five days pay a registration fee of ₹500. Registration is on the official site, nudisiri.alvas.org, and details are available on 81477 21532. The festival is open to the public.
+
+The programme includes the three-day Nudisiri literary conference, a two-day green dialogue (Hasiru Samvada), the students' conference Vidyarthisiri on 8 January and the youth conference Yuvasiri on 9 January. Literary critic Narahalli Balasubrahmanya will preside over Nudisiri, and senior journalist Vishweshwar Bhat will inaugurate it.
+
+Every evening from 6 pm to 10 pm, the Virasat stage hosts the cultural programme. It opens on 6 January with a cultural chariot procession and a Ganga Aarti by a troupe from Haridwar. Two artists from classical and folk traditions will receive the Virasat Awards.
+
+There will also be a state-level Scouts and Guides Jamboree, which is expected to draw more than 5,000 participants, and five exhibitions on agriculture, science, food, literature and art.`,
+    sources: [
+      {
+        title: "Udayavani: Alva's Nudisiri-Virasat 2027: Delegate registration begins",
+        url: "https://udayavani.com/karnataka/alvas-nudisiri-virasat-2027-delegate-registration-begins-moodubidire-528031?lang=en",
+      },
+      {
+        title: "News Karnataka: Alva's Nudisiri-Virasat to be held in Moodbidri from January 6 to 10",
+        url: "https://newskarnataka.com/mangaluru/alvas-nudisiri-virasat-to-be-held-in-moodbidri-from-january-6-to-10/09102026/",
+      },
+      { title: "Alva's Nudisiri official registration", url: "https://nudisiri.alvas.org/" },
+    ],
+  },
+  {
+    slug: "alvas-waste-management-knowledge-centre",
+    title: "Alva's to set up a waste management knowledge centre in Moodubidire",
+    summary:
+      "The plan was announced at a Hasiru Samvada programme on turning waste into wealth.",
+    category: "Education",
+    date: "2026-11-16",
+    author: "Mangalore Daily Desk",
+    body: `Alva's Education Foundation plans to set up a waste management knowledge centre on its campus in Moodubidire. It also plans a field study trip for students to Indore, which is known across India for its waste management.
+
+The plan was announced at a programme held under Hasiru Samvada, the foundation's green dialogue series. The theme was "Waste to Wealth: Circular Economy for Food, Fuel, Fertiliser and Resource Security".
+
+The main speaker was Sudhir Puloria, director of Nipton Waste Solutions in Indore. He urged people to separate waste at home into four types: wet waste, dry waste, household hazardous waste and sanitary waste.`,
+    sources: [
+      {
+        title: "Udayavani: Alva's Education Foundation to establish waste management knowledge centre in Moodbidri",
+        url: "https://udayavani.com/karnataka/alvas-education-foundation-to-establish-waste-management-knowledge-centre-in-moodbidri-303686?lang=en",
+      },
+    ],
+  },
+  {
+    slug: "alvas-college-mangalore-university-athletics-24th-title",
+    title: "Alva's College wins Mangalore University athletics title for the 24th time",
+    summary:
+      "Alva's athletes won 58 medals, 38 of them gold, at the 46th inter-college meet.",
+    category: "Education",
+    date: "2026-11-14",
+    author: "Mangalore Daily Desk",
+    body: `Alva's College, Moodubidire, has won the overall championship at the 46th Mangalore University Inter-College Men's and Women's Athletics Meet. It is the 24th time the college has taken the title.
+
+The meet was held from 11 to 13 November, organised by Mangalore University with Government First Grade College, Tenkanidiyoor, Udupi.
+
+Alva's athletes won 58 medals, 38 gold and 20 silver, and scored 466 points: 274 in the men's events and 192 in the women's.
+
+Ankit Jogi set two new meet records, in the men's 200m and the men's 4x100m relay. Manish (400m) and Vibha Shankar Kumar (100m) were named best athletes.
+
+Alva's Education Foundation chairman Dr M. Mohan Alva congratulated the team.`,
+    sources: [
+      {
+        title: "Udayavani: 46th Mangalore University Inter-College Athletics: Alva's wins overall championship for the 24th time",
+        url: "https://udayavani.com/karnataka/46th-mangalore-university-inter-college-athletics-alvas-wins-overall-championship-for-the-24th-time-140130?lang=en",
+      },
+    ],
+  },
+  {
+    slug: "alvas-school-state-under-17-athletics-champions",
+    title: "Alva's School are state under-17 athletics champions with 26 medals",
+    summary:
+      "The school won 11 gold, 8 silver and 7 bronze at the Karnataka state meet, and 12 athletes go on to the national school meet.",
+    category: "Education",
+    date: "2026-11-05",
+    author: "Mangalore Daily Desk",
+    body: `Alva's School, Moodubidire, won the overall championship at the Karnataka state athletics meet for under-17 boys and girls, held from 1 to 3 November.
+
+The school's athletes won 26 medals: 11 gold, 8 silver and 7 bronze. They also took the boys' and girls' team awards.
+
+Megha won gold in the 400m and silver in the 800m, and was part of the winning 4x400m relay team. Aditya won gold in the 800m and the 4x400m relay. Tushar won silver in the 800m, Subhash won silver in the 110m hurdles and Rakshita won bronze in the triple jump.
+
+Twelve Alva's athletes have been selected to compete at the national school meet.
+
+The result follows the school's strong showing at the Dakshina Kannada district meet a week earlier, where it won 74 medals.`,
+    sources: [
+      {
+        title: "Karavali Times: Alvas School clinches overall championship with 26 medals at state athletics meet",
+        url: "https://karavalitimes.com/alvas-school-clinches-overall-championship-with-26-medals-at-state-athletics-meet/",
+      },
+    ],
+  },
+  {
+    slug: "alvas-school-district-athletics-74-medals",
+    title: "Alva's School wins 74 medals and sets 15 records at district athletics meet",
+    summary:
+      "Alva's took the under-14 boys' and the under-17 boys' and girls' team titles at the Dakshina Kannada meet.",
+    category: "Education",
+    date: "2026-10-29",
+    author: "Mangalore Daily Desk",
+    body: `Athletes from Alva's School, Moodubidire, won 74 medals at the Dakshina Kannada district-level athletics meet for under-14 and under-17 boys and girls: 35 gold, 31 silver and 8 bronze.
+
+They also set 15 new meet records and won three team championships: under-14 boys, under-17 boys and under-17 girls.
+
+The record-setters included Aditya, Subhash, Aman, Tushar, Megha, Samiksha, Poorvi, Anushree P. S., Sujatha and Mokshith.
+
+The meet was organised by the Dakshina Kannada Zilla Panchayat, the DDPI office in Mangaluru, the BEO office in Bantwal and Thumbay English Medium School.
+
+Alva's Education Foundation chairman Dr M. Mohan Alva congratulated the winners. Several of the same athletes went on to win medals for the school at the state meet in early November.`,
+    sources: [
+      {
+        title: "Udayavani: Alva's shines with 74 medals and 15 meet records in district-level athletics",
+        url: "https://udayavani.com/karnataka/alvas-school-dominates-dakshina-kannada-district-athletics-74-medals-15-records-377687?lang=en",
+      },
+    ],
+  },
   {
     slug: "alvas-education-foundation-moodubidire-guide",
     title: "Alva's Education Foundation: a guide to the Moodubidire campus",
