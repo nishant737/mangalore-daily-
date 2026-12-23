@@ -26,6 +26,62 @@ export type NewsPost = {
 
 export const news: NewsPost[] = [
   {
+    slug: "alvas-nudisiri-honorary-award-2027-dr-s-p-yoganna",
+    title: "Alva's Nudisiri Honorary Award 2027 goes to medical writer Dr S.P. Yoganna",
+    summary:
+      "The Mysuru doctor, who has written more than 90 books on medicine in Kannada, will receive the award at Vidyagiri on 9 January.",
+    category: "Education",
+    date: "2026-12-22",
+    author: "Mangalore Daily Desk",
+    body: `Dr S.P. Yoganna, the medical writer and chairman of Suyog Hospital in Mysuru, has been chosen for the Alva's Nudisiri Honorary Award 2027.
+
+Alva's Education Foundation gives the award to people who have spent their lives working for the land, language and culture of Karnataka. It comes with a cash prize of ₹25,000.
+
+Dr Yoganna has written more than 90 works on medicine in Kannada. He recently presided over the first comprehensive Kannada Medical Literature Conference, held by Rajiv Gandhi University of Health Sciences. His three-volume "Arogya Vishwakosha" and his "Kannada Vaidya Padakosha", a dictionary of medical terms in Kannada, were released at that conference.
+
+The award will be presented on 9 January during Alva's Nudisiri-Virasat 2027, which runs from 6 to 10 January at the foundation's Vidyagiri campus in Moodubidire. The festival also includes Vidyarthisiri, the students' conference led by Alva's school students, on 8 January.
+
+Delegate registration for the festival is open at nudisiri.alvas.org. The fee is ₹500 for food and stay for all five days.`,
+    sources: [
+      {
+        title: "Star of Mysore: Dr. S.P. Yoganna to receive Alva's Nudisiri Award",
+        url: "https://starofmysore.com/dr-s-p-yoganna-to-receive-alvas-nudisiri-award",
+      },
+      { title: "Alva's Nudisiri official registration", url: "https://nudisiri.alvas.org/" },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
+    ],
+  },
+  {
+    slug: "karavali-utsav-2026-27-mangaluru-december-events",
+    title: "Karavali Utsav 2026-27 is on: concerts, beach events and double-decker rides till 31 January",
+    summary:
+      "The coastal festival opened on 18 December. Here is what is on in Mangaluru for the rest of December.",
+    category: "Culture",
+    date: "2026-12-18",
+    author: "Mangalore Daily Desk",
+    body: `Karavali Utsav 2026-27, the district's annual coastal festival, opened in Mangaluru on 18 December with a cultural procession and an inauguration at the Karavali Utsav Ground. It runs until 31 January 2027.
+
+Dakshina Kannada Deputy Commissioner Darshan H V announced the programme on 3 December. Events are spread across the Karavali Utsav Ground, Tannirbhavi, Panambur, Sasihithlu and Someshwara beaches, Kadri Park, Sultan Battery, Pilikula and the Netravati river.
+
+Kerala band Thaikkudam Bridge played at Tannirbhavi Beach on 19 December, and composer Vishal Bhardwaj performed on 20 December.
+
+On 23 December, a wine and cheese festival is being held at Tannirbhavi Beach with the Wine Board.
+
+Until 30 December, two open-top double-decker buses are running sightseeing trips around the city, and helicopter rides are available from Sultan Battery. Cultural programmes are held every evening at the Karavali Utsav Ground until 3 January, except on Christmas Eve. Kadri Park also hosts programmes on some days.
+
+More concerts are lined up in January, including Raghu Dixit at Panambur Beach on 2 January and Kanika Kapoor on 3 January. Timings can change, so check with the district administration before you go.`,
+    sources: [
+      {
+        title: "Daijiworld: Karavali Utsav from Dec 18 to Jan 31; star performances, beach festivals & adventure events planned",
+        url: "https://daijiworld.com/news/newsDisplay?newsID=1336985",
+      },
+      {
+        title: "Vartha Bharati: Mangaluru to host Karavali Utsav 2026-27 from December 18 to January 31",
+        url: "https://english.varthabharati.in/karavali/mangaluru-to-host-karavali-utsav-2026-27-from-december-18-to-january-31-says-dc-darshan-h-v-2295648",
+      },
+    ],
+  },
+  {
     slug: "mangaluru-roundup-november-december-2026",
     title: "Mangaluru round-up: Deloitte office, data centre site, Konkani music marathon and Namma Run",
     summary:
@@ -80,6 +136,7 @@ Vidyarthisiri is part of the five-day Alva's Nudisiri-Virasat festival, which ru
         title: "Udayavani: T S Nagabharana to inaugurate Alva's Vidyarthisiri-2027 literary conference",
         url: "https://udayavani.com/karnataka/moodbidri-t-s-nagabharana-to-inaugurate-alvas-vidyarthisiri-2027-literary-conference-982887?lang=en",
       },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
     ],
   },
   {
@@ -111,6 +168,7 @@ There will also be a state-level Scouts and Guides Jamboree, which is expected t
         url: "https://newskarnataka.com/mangaluru/alvas-nudisiri-virasat-to-be-held-in-moodbidri-from-january-6-to-10/09102026/",
       },
       { title: "Alva's Nudisiri official registration", url: "https://nudisiri.alvas.org/" },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
     ],
   },
   {
@@ -131,6 +189,7 @@ The main speaker was Sudhir Puloria, director of Nipton Waste Solutions in Indor
         title: "Udayavani: Alva's Education Foundation to establish waste management knowledge centre in Moodbidri",
         url: "https://udayavani.com/karnataka/alvas-education-foundation-to-establish-waste-management-knowledge-centre-in-moodbidri-303686?lang=en",
       },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
     ],
   },
   {
@@ -155,6 +214,7 @@ Alva's Education Foundation chairman Dr M. Mohan Alva congratulated the team.`,
         title: "Udayavani: 46th Mangalore University Inter-College Athletics: Alva's wins overall championship for the 24th time",
         url: "https://udayavani.com/karnataka/46th-mangalore-university-inter-college-athletics-alvas-wins-overall-championship-for-the-24th-time-140130?lang=en",
       },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
     ],
   },
   {
@@ -179,6 +239,7 @@ The result follows the school's strong showing at the Dakshina Kannada district 
         title: "Karavali Times: Alvas School clinches overall championship with 26 medals at state athletics meet",
         url: "https://karavalitimes.com/alvas-school-clinches-overall-championship-with-26-medals-at-state-athletics-meet/",
       },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
     ],
   },
   {
@@ -203,6 +264,7 @@ Alva's Education Foundation chairman Dr M. Mohan Alva congratulated the winners.
         title: "Udayavani: Alva's shines with 74 medals and 15 meet records in district-level athletics",
         url: "https://udayavani.com/karnataka/alvas-school-dominates-dakshina-kannada-district-athletics-74-medals-15-records-377687?lang=en",
       },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
     ],
   },
   {
@@ -224,6 +286,9 @@ The foundation also has a group of health science colleges, covering Ayurveda, H
 Alva's is also known for its cultural events. Alva's Virasat and Alva's Nudisiri are celebrations held by the foundation that draw visitors from across Karnataka.
 
 For admissions and course details, contact the foundation at info@alvas.org or 08258-238104, or visit alvas.org.`,
+    sources: [
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
+    ]
   },
   {
     slug: "alvas-schools-and-pu-college-moodubidire",
@@ -242,6 +307,9 @@ Studying on one campus from school to degree is a big reason families from acros
 Alva's also has a College of Education, which trains future teachers, and a College of Physical Education.
 
 Admission rules, fees and syllabus details change from year to year. For the latest information, contact the foundation at info@alvas.org or 08258-238104, or visit alvas.org.`,
+    sources: [
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
+    ]
   },
   {
     slug: "alvas-health-science-colleges-moodubidire",
@@ -262,6 +330,9 @@ Alva's College of Physiotherapy and Research Center offers the Bachelor of Physi
 The foundation also runs Alva's College of Nursing, Alva's College of Pharmacy, Alva's College of Hospital Administration, and Alva's College of Medical Laboratory Technology and Research Centre.
 
 Admission to undergraduate Ayurveda and Homoeopathy courses in India is through the NEET exam. Seats, fees and eligibility change each year, so check with the college before applying: info@alvas.org, 08258-238104, or alvas.org.`,
+    sources: [
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
+    ]
   },
   {
     slug: "monsoon-dakshina-kannada-what-to-expect",
