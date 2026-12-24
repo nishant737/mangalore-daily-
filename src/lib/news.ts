@@ -26,6 +26,149 @@ export type NewsPost = {
 
 export const news: NewsPost[] = [
   {
+    slug: "alvas-schools-hostels-moodubidire-guide-for-parents",
+    title: "Alva's schools and hostels in Moodubidire: one of Karnataka's biggest residential campuses",
+    summary:
+      "English, Kannada, ICSE and CBSE schools on one campus, and hostels with more than 11,000 places for PU students alone. A guide for parents.",
+    category: "Education",
+    date: "2026-12-24",
+    author: "Mangalore Daily Desk",
+    body: `Families looking for a residential school in coastal Karnataka often start with Alva's Education Foundation in Moodubidire, about 35 km from Mangaluru. Students can live and study on the same campus from kindergarten through to Class 12, and then go on to a degree or professional course without changing towns.
+
+Alva's runs several schools at Vivekanandanagara, Puthige, near Moodubidire. There is a kindergarten, English medium primary, higher primary and high schools, Kannada medium higher primary and high schools, and Alva's ICSE school. Alva's Central School, which is affiliated to CBSE, New Delhi, opened in 2018. Parents can choose the medium and board that suits their child while keeping them on the same campus.
+
+The hostels are one of the main reasons families from other districts send their children to Alva's. Alva's Pre-University College lists 6,521 hostel places for boys and 4,588 for girls. Each floor has its own warden, and every hostel has its own mess and kitchen. Student welfare officers keep an eye on both health and studies.
+
+The PU hostels have a medical unit with resident doctors and a rest room for students who fall ill. Water, electricity and hot water are available round the clock. There is a stationery shop and canteen, daily housekeeping, paid laundry, and an in-house salon. The schools also list hostel facilities for their students.
+
+Alva's students did well on the sports field this year. Alva's School won 74 medals and set 15 records at the Dakshina Kannada district athletics meet in October. In November, it became the Karnataka state under-17 athletics champion with 26 medals, and 12 of its athletes were picked for the national school meet. Alva's College won the Mangalore University athletics title for the 24th time.
+
+The foundation says more than 3 lakh students have studied with it across more than 300 programmes. Students also get a stage at the foundation's own festivals. At Vidyarthisiri on 8 January 2027, an Alva's Central School student will preside over the students' literary conference.
+
+Admission rules, fees and hostel charges change every year, and the figures on third-party college sites often disagree. Check with the school directly before you apply. The schools office is on 77602 72525 and ao-schools@alvas.org. The foundation is on 08258-238104 and info@alvas.org.`,
+    sources: [
+      { title: "Alva's Schools official website", url: "https://alvasschools.com/" },
+      { title: "Alva's Central School (CBSE) official website", url: "https://alvascentralschool.com/" },
+      {
+        title: "Alva's Pre-University College: hostel facilities",
+        url: "https://alvaspucollege.org/facilities/alvas-hostel/",
+      },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
+    ],
+  },
+  {
+    slug: "alvas-2026-year-in-review",
+    title: "Alva's in 2026: athletics titles, a waste management plan and a festival ahead",
+    summary:
+      "A look back at the year for Alva's Education Foundation in Moodubidire, and what is coming up in January.",
+    category: "Education",
+    date: "2026-12-24",
+    author: "Mangalore Daily Desk",
+    body: `It has been a busy year for Alva's Education Foundation in Moodubidire. Here are the main stories from the last few months.
+
+Sport: Alva's School athletes won 74 medals, 35 of them gold, and set 15 meet records at the Dakshina Kannada district meet in October. At the Karnataka state under-17 meet from 1 to 3 November, the school won 26 medals and the overall championship, and 12 athletes qualified for the national school meet. Alva's College then won the Mangalore University inter-college athletics title for the 24th time, with 58 medals.
+
+Jobs: the 16th Alva's Pragati placement drive at Vidyagiri drew 15,539 job seekers this year. A total of 285 companies selected 2,394 candidates and shortlisted 5,935 more.
+
+Environment: at a Hasiru Samvada programme in November, the foundation announced plans for a waste management knowledge centre on campus and a student study trip to Indore.
+
+Coming up: Alva's Nudisiri-Virasat 2027 runs from 6 to 10 January at Vidyagiri. Literary critic Narahalli Balasubrahmanya will preside over Nudisiri, and the students' conference Vidyarthisiri on 8 January will be led by an Alva's Central School student. Mysuru medical writer Dr S.P. Yoganna will receive the Alva's Nudisiri Honorary Award on 9 January. Delegate registration costs ₹500, which covers food and stay for all five days, at nudisiri.alvas.org.`,
+    sources: [
+      {
+        title: "Udayavani: Alva's shines with 74 medals and 15 meet records in district-level athletics",
+        url: "https://udayavani.com/karnataka/alvas-school-dominates-dakshina-kannada-district-athletics-74-medals-15-records-377687?lang=en",
+      },
+      {
+        title: "Karavali Times: Alvas School clinches overall championship with 26 medals at state athletics meet",
+        url: "https://karavalitimes.com/alvas-school-clinches-overall-championship-with-26-medals-at-state-athletics-meet/",
+      },
+      {
+        title: "Pingara: Alva's Pragati 2026: 2,394 candidates get jobs, 5,935 shortlisted",
+        url: "https://pingara.com/english-news/alvas-pragati-2026-2394-candidates-get-jobs-5935-shortlisted/",
+      },
+      {
+        title: "Star of Mysore: Dr. S.P. Yoganna to receive Alva's Nudisiri Award",
+        url: "https://starofmysore.com/dr-s-p-yoganna-to-receive-alvas-nudisiri-award",
+      },
+      { title: "Alva's Nudisiri official registration", url: "https://nudisiri.alvas.org/" },
+      { title: "Alva's Schools official website", url: "https://alvasschools.com/" },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
+    ],
+  },
+  {
+    slug: "mangaluru-christmas-2026-bishop-message-special-trains",
+    title: "Christmas in Mangaluru: Bishop's message, and special trains for the holiday rush",
+    summary:
+      "Bishop Peter Paul Saldanha called for compassion and justice. Special trains run between Mangaluru and Goa via Udupi.",
+    category: "Culture",
+    date: "2026-12-23",
+    author: "Mangalore Daily Desk",
+    body: `Mangaluru is ready for Christmas. Churches, homes and shops across the city are lit up with stars and cribs.
+
+On 23 December, Mangalore Bishop Dr Peter Paul Saldanha gave his Christmas message at the diocese's annual "Christmas with the Media" programme at the Bishop's House in Kodialbail. The message was titled "Jesus Christ is God's Human Face".
+
+The Bishop said inequality, violence and the abuse of power still challenge the world. He urged people to resist injustice and stand with the wounded, the excluded and the forgotten. He asked people of all faiths to be instruments of love, compassion and peace, and wished everyone a happy Christmas and a blessed 2027.
+
+If you are travelling for the holidays, South Western Railway is running special trains. Train 06233 left Mangaluru Central for Vasco-da-Gama at 10.30 pm on 23 December. The return train, 06234, leaves Vasco-da-Gama at 1.30 pm on Sunday, 27 December, and reaches Mangaluru Central at 9 pm. It stops at Madgaon, Canacona, Karwar, Ankola, Gokarna Road, Kumta, Murdeshwar, Bhatkal, Mookambika Road Byndoor, Kundapura, Udupi, Mulki and Surathkal.
+
+Karavali Utsav cultural programmes at the Karavali Utsav Ground take a break on Christmas Eve and continue after that.`,
+    sources: [
+      {
+        title: "Daijiworld: Mangalore Bishop Dr Peter Paul Saldanha calls for compassion, justice in Christmas message",
+        url: "https://daijiworld.com/news/newsDisplay?newsID=1339734",
+      },
+      {
+        title: "The Hans India: Mangaluru Diocese celebrates Christmas with media fraternity",
+        url: "https://www.thehansindia.com/news/cities/bengaluru/mangaluru-diocese-celebrates-christmas-with-media-fraternity-1155095",
+      },
+      {
+        title: "Mangalore Today: Christmas rush: SWR to operate special trains",
+        url: "https://www.mangaloretoday.com/main/Christmas-rush-SWR-to-operate-special-trains-between-Bengaluru-Belagavi-and-Mangaluru-Vasco-da-Gama.html",
+      },
+    ],
+  },
+  {
+    slug: "udupi-malpe-island-tender-review-protest-postponed",
+    title: "Udupi: leaders seek review of Malpe island tender, protest put off",
+    summary:
+      "Fishing groups fear the plan to develop three islands near Malpe harbour could hurt traditional fishermen.",
+    category: "Politics",
+    date: "2026-12-22",
+    author: "Mangalore Daily Desk",
+    body: `Fishing organisations and political leaders from Udupi district have asked the state government to review a tender to develop three islands near the entrance of Malpe Fishing Harbour. They are worried the project could harm the livelihoods of traditional fishermen.
+
+The issue was discussed at a meeting at the Bengaluru office of Udupi district in-charge minister Rizwan Harshad, with Fisheries Minister Basavanthappa. Rizwan Harshad asked the fisheries minister to reconsider the tender file, and said he would take the matter to the Chief Minister.
+
+Udupi MLA Yashpal Suvarna, former minister Pramod Madhwaraj, Udupi DCC president Kishan Hegde Kolke Bail and fishing leader G. Shankar were among those at the meeting.
+
+After the meeting, a protest planned for 26 December was postponed for now. This does not mean the tender has been cancelled or the project dropped.`,
+    sources: [
+      {
+        title: "News Karnataka: Malpe island tender review sought by Udupi leaders",
+        url: "https://newskarnataka.com/udupi/malpe-island-tender-review-sought-by-udupi-leaders/22122026/",
+      },
+    ],
+  },
+  {
+    slug: "christ-school-manipal-annual-day-innova-2026",
+    title: "Christ School, Manipal celebrates annual day 'Innova – Humanity 2026'",
+    summary: "The Udupi school's annual day on 18 December focused on innovation, AI and values.",
+    category: "Education",
+    date: "2026-12-19",
+    author: "Mangalore Daily Desk",
+    body: `Christ School in Manipal, Udupi district, held its annual day, "Innova – Humanity 2026", on 18 December.
+
+The chief guest was Manohar S Shetty, managing director of Sai Radha Developers, who opened the event in a robot-themed inauguration. He spoke to students about innovation, focus and moral values. The school's correspondent, Fr Romeo Lewis, spoke about AI and technology.
+
+Principal Eliza Vaz welcomed the gathering, and Reshma Suares presented the annual report. Students who had done well during the year were honoured.`,
+    sources: [
+      {
+        title: "Daijiworld: Christ School Manipal celebrates Annual Day 'Innova'",
+        url: "https://daijiworld.com/news/newsDisplay?newsID=1338408",
+      },
+    ],
+  },
+  {
     slug: "alvas-nudisiri-honorary-award-2027-dr-s-p-yoganna",
     title: "Alva's Nudisiri Honorary Award 2027 goes to medical writer Dr S.P. Yoganna",
     summary:
@@ -136,6 +279,7 @@ Vidyarthisiri is part of the five-day Alva's Nudisiri-Virasat festival, which ru
         title: "Udayavani: T S Nagabharana to inaugurate Alva's Vidyarthisiri-2027 literary conference",
         url: "https://udayavani.com/karnataka/moodbidri-t-s-nagabharana-to-inaugurate-alvas-vidyarthisiri-2027-literary-conference-982887?lang=en",
       },
+      { title: "Alva's Schools official website", url: "https://alvasschools.com/" },
       { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
     ],
   },
@@ -239,6 +383,7 @@ The result follows the school's strong showing at the Dakshina Kannada district 
         title: "Karavali Times: Alvas School clinches overall championship with 26 medals at state athletics meet",
         url: "https://karavalitimes.com/alvas-school-clinches-overall-championship-with-26-medals-at-state-athletics-meet/",
       },
+      { title: "Alva's Schools official website", url: "https://alvasschools.com/" },
       { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
     ],
   },
@@ -264,6 +409,7 @@ Alva's Education Foundation chairman Dr M. Mohan Alva congratulated the winners.
         title: "Udayavani: Alva's shines with 74 medals and 15 meet records in district-level athletics",
         url: "https://udayavani.com/karnataka/alvas-school-dominates-dakshina-kannada-district-athletics-74-medals-15-records-377687?lang=en",
       },
+      { title: "Alva's Schools official website", url: "https://alvasschools.com/" },
       { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
     ],
   },
@@ -308,6 +454,7 @@ Alva's also has a College of Education, which trains future teachers, and a Coll
 
 Admission rules, fees and syllabus details change from year to year. For the latest information, contact the foundation at info@alvas.org or 08258-238104, or visit alvas.org.`,
     sources: [
+      { title: "Alva's Schools official website", url: "https://alvasschools.com/" },
       { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
     ]
   },
