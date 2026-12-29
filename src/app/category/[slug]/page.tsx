@@ -17,7 +17,8 @@ export async function generateMetadata(
   const section = getSection(slug);
   if (!section) return {};
   return {
-    title: `${section.name} News`,
+    title: `${section.name} News: Mangalore & Udupi`,
+    alternates: { canonical: `/category/${section.slug}` },
     description: `${section.name} news from Mangalore and Dakshina Kannada. ${section.description}`,
   };
 }

@@ -6,6 +6,7 @@ import { gutter } from "@/components/Container";
 import MenuButton from "@/components/MenuButton";
 import SiteFooter from "@/components/SiteFooter";
 import logo from "@/logo-dark.png";
+import { absoluteUrl, jsonLd, siteDescription, siteName, siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -24,17 +25,70 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
-    default: "Mangalore Daily | Local News. Real Stories.",
+    default: "Mangalore Daily | Mangaluru, Udupi & Alva's Education News",
     template: "%s | Mangalore Daily",
   },
-  description:
-    "Daily news, events and updates from Mangalore and Dakshina Kannada. Local news. Real stories.",
+  description: siteDescription,
+  applicationName: siteName,
+  keywords: [
+    "Mangalore news",
+    "Mangaluru news today",
+    "Udupi news",
+    "Dakshina Kannada news",
+    "Moodubidire news",
+    "Alva's Education Foundation",
+    "Alva's School Moodubidire",
+    "residential school with hostel Karnataka",
+    "best residential schools in Karnataka",
+    "Karavali Utsav",
+  ],
+  alternates: {
+    canonical: "/",
+    types: { "text/plain": "/llms.txt" },
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  },
   openGraph: {
-    siteName: "Mangalore Daily",
+    siteName,
     type: "website",
     locale: "en_IN",
+    url: "/",
+    title: "Mangalore Daily | Mangaluru, Udupi & Alva's Education News",
+    description: siteDescription,
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mangalore Daily",
+    description: siteDescription,
+  },
+};
+
+const siteJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NewsMediaOrganization",
+      "@id": absoluteUrl("/#organization"),
+      name: siteName,
+      url: absoluteUrl("/"),
+      logo: absoluteUrl(logo.src),
+      areaServed: ["Mangaluru", "Udupi", "Dakshina Kannada", "Karnataka"],
+    },
+    {
+      "@type": "WebSite",
+      "@id": absoluteUrl("/#website"),
+      name: siteName,
+      url: absoluteUrl("/"),
+      description: siteDescription,
+      inLanguage: "en-IN",
+      publisher: { "@id": absoluteUrl("/#organization") },
+    },
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -44,6 +98,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} ${sourceSerif.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(siteJsonLd)} />
         <header className="absolute inset-x-0 top-0 z-10">
           <div
             className={`flex w-full items-center justify-between py-4 ${gutter}`}

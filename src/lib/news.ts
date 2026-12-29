@@ -6,6 +6,9 @@
 // Add `sources` with links to the original reports so readers can check
 // them. They appear at the end of the story.
 //
+// Add `faq` with common questions and short, factual answers. They appear
+// under the story and are marked up for Google and AI answer engines.
+//
 // Set `category` to "Education", "Politics" or "Culture" to make the story
 // appear in that section on the homepage.
 
@@ -22,9 +25,220 @@ export type NewsPost = {
   author: string;
   body: string;
   sources?: { title: string; url: string }[];
+  // Optional questions and answers shown at the end of the story. They help
+  // search engines and AI assistants answer readers' questions directly.
+  faq?: { question: string; answer: string }[];
+  // Optional extra search terms for this story.
+  keywords?: string[];
 };
 
 export const news: NewsPost[] = [
+  {
+    slug: "radio-alvas-88-4-fm-community-radio-moodubidire",
+    title: "Radio Alva's 88.4 FM: Alva's Education Foundation launches community radio in Moodubidire",
+    summary:
+      "Star Sports Kannada presenter Reena D'Souza inaugurates the new community radio station at Alva's College on 29 December.",
+    category: "Education",
+    date: "2026-12-29",
+    author: "Mangalore Daily Desk",
+    keywords: ["Radio Alva's", "88.4 FM", "community radio Moodubidire", "Alva's College"],
+    body: `Alva's Education Foundation has set up a community radio station, Radio Alva's 88.4 FM, in Moodubidire. It is set to be inaugurated at 10 am on 29 December at the Kuvempu Auditorium of Alva's (Autonomous) College.
+
+The station's motto is "Idu Sundara Nalina Swaranudi". Reena D'Souza, a sports presenter with Star Sports Kannada, is the guest who will inaugurate it.
+
+Foundation chairman Dr M. Mohan Alva will preside. The chief guests are Khader Shah, Dakshina Kannada District Information Officer; K. Honnegowda, Joint Director of Agriculture for the district; and Guruprasad Balakrishna, president of the Association of Community Radio Stations of Karnataka. Managing trustee Vivek Alva and Alva's College principal Dr Kurian will also attend.
+
+Community radio stations broadcast to a small local area and give local people, including students, a chance to make programmes. For Alva's students, the station adds a new way to learn broadcasting alongside their studies.
+
+The launch comes a week before Alva's Nudisiri-Virasat 2027, which runs from 6 to 10 January at Vidyagiri.`,
+    sources: [
+      {
+        title: "Vartha Bharati: Radio Alva's 88.4 FM to be inaugurated in Moodbidri on December 29",
+        url: "https://english.varthabharati.in/karavali/radio-alvas-884-fm-to-be-inaugurated-in-moodbidri-on-december-29-2302330",
+      },
+      { title: "Alva's College official website", url: "https://alvascollege.org/" },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
+    ],
+    faq: [
+      {
+        question: "What frequency is Radio Alva's on?",
+        answer: "Radio Alva's broadcasts on 88.4 FM from Moodubidire, Dakshina Kannada.",
+      },
+      {
+        question: "Who runs Radio Alva's?",
+        answer:
+          "It is a community radio station set up by Alva's Education Foundation, chaired by Dr M. Mohan Alva.",
+      },
+      {
+        question: "When was Radio Alva's launched?",
+        answer:
+          "It was scheduled to be inaugurated at 10 am on 29 December 2026 at the Kuvempu Auditorium of Alva's College, Moodubidire.",
+      },
+    ],
+  },
+  {
+    slug: "alvas-december-2026-roundup-moodubidire",
+    title: "Alva's news round-up, December 2026: radio station, badminton titles, Christmas and Nudisiri",
+    summary:
+      "Everything that happened at Alva's Education Foundation in Moodubidire in the second half of December, and what is next.",
+    category: "Education",
+    date: "2026-12-29",
+    author: "Mangalore Daily Desk",
+    keywords: ["Alva's news", "Alva's School Moodubidire", "Alva's Education Foundation", "Nudisiri 2027"],
+    body: `Here is everything that has happened at Alva's Education Foundation in Moodubidire over the last two weeks.
+
+Radio Alva's 88.4 FM: the foundation's new community radio station is set to be inaugurated on 29 December at Alva's College, by Star Sports Kannada presenter Reena D'Souza.
+
+Ball badminton: Alva's PU teams won both the boys' and girls' titles at the state-level pre-university ball badminton tournament in Ballari. The boys beat Hassan 2-0 and the girls beat Bengaluru South 2-1. It is the 21st time Alva's has won the double.
+
+Christmas: nearly 8,000 people attended Alva's Christmas 2026 celebration at Vidyagiri, where about 350 students sang carols and put on a live Nativity scene. Archbishop Emeritus Bernard Moras of Bengaluru was the chief guest.
+
+Nudisiri award: Mysuru medical writer Dr S.P. Yoganna has been chosen for the Alva's Nudisiri Honorary Award 2027, which comes with ₹25,000. He will receive it on 9 January.
+
+Coming up: Alva's Nudisiri-Virasat 2027 runs from 6 to 10 January at Vidyagiri, with the students' conference Vidyarthisiri on 8 January and the youth conference Yuvasiri on 9 January. Delegates can register for ₹500, which covers food and stay for all five days, at nudisiri.alvas.org.
+
+For admissions to Alva's schools, PU college and hostels, see our guide to Alva's schools and hostels, or contact the schools office on 77602 72525.`,
+    sources: [
+      {
+        title: "Vartha Bharati: Radio Alva's 88.4 FM to be inaugurated in Moodbidri on December 29",
+        url: "https://english.varthabharati.in/karavali/radio-alvas-884-fm-to-be-inaugurated-in-moodbidri-on-december-29-2302330",
+      },
+      {
+        title: "Udayavani: Alva's teams win double titles at state-level ball badminton tournament",
+        url: "https://udayavani.com/karnataka/alvas-teams-win-double-titles-at-state-level-ball-badminton-tournament-797067?lang=en",
+      },
+      {
+        title: "Pingara: Christmas spirit comes alive at Alva's with 8,000 participants",
+        url: "https://pingara.com/english-news/christmas-spirit-at-alvas-2026/",
+      },
+      {
+        title: "Star of Mysore: Dr. S.P. Yoganna to receive Alva's Nudisiri Award",
+        url: "https://starofmysore.com/dr-s-p-yoganna-to-receive-alvas-nudisiri-award",
+      },
+      { title: "Alva's Nudisiri official registration", url: "https://nudisiri.alvas.org/" },
+      { title: "Alva's Schools official website", url: "https://alvasschools.com/" },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
+    ],
+    faq: [
+      {
+        question: "When is Alva's Nudisiri-Virasat 2027?",
+        answer:
+          "It runs from 6 to 10 January 2027 at the Vidyagiri campus of Alva's Education Foundation in Moodubidire.",
+      },
+      {
+        question: "How do I register for Alva's Nudisiri 2027?",
+        answer:
+          "Register at nudisiri.alvas.org. The ₹500 fee covers food and stay for all five days. Details are available on 81477 21532.",
+      },
+    ],
+  },
+  {
+    slug: "alvas-ball-badminton-state-pu-double-title-21st-time",
+    title: "Alva's wins state PU ball badminton double title for the 21st time",
+    summary:
+      "Alva's boys beat Hassan 2-0 and the girls beat Bengaluru South 2-1 in the finals at Ballari.",
+    category: "Education",
+    date: "2026-12-26",
+    author: "Mangalore Daily Desk",
+    keywords: ["Alva's PU College", "ball badminton", "Alva's sports"],
+    body: `Alva's teams from Moodubidire have won both the boys' and girls' titles at the state-level pre-university ball badminton tournament.
+
+The tournament was organised by the Department of School Education (Pre-University) for Vijayanagara and Ballari districts, with SUJS Pre-University College, Ballari.
+
+In the boys' final, Alva's beat the Hassan district team 2-0. In the girls' final, Alva's beat Bengaluru South 2-1.
+
+It is the 21st time Alva's has won both titles at this level. Dr M. Mohan Alva, chairman of Alva's Education Foundation, congratulated the players.
+
+The win adds to a strong year for Alva's in sport. Alva's School became the Karnataka state under-17 athletics champion in November, and Alva's College won the Mangalore University athletics title for the 24th time.`,
+    sources: [
+      {
+        title: "Udayavani: Alva's teams win double titles at state-level ball badminton tournament",
+        url: "https://udayavani.com/karnataka/alvas-teams-win-double-titles-at-state-level-ball-badminton-tournament-797067?lang=en",
+      },
+      { title: "Alva's Pre-University College official website", url: "https://alvaspucollege.org/" },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
+    ],
+  },
+  {
+    slug: "mangaluru-airport-75-years-civil-aviation",
+    title: "Mangaluru airport marks 75 years of civil aviation with a record 2.55 million passengers",
+    summary:
+      "It is 75 years since Jawaharlal Nehru landed at Bajpe Aerodrome on Christmas Day 1951. A bigger terminal is being built.",
+    category: "City",
+    date: "2026-12-25",
+    author: "Mangalore Daily Desk",
+    keywords: ["Mangaluru International Airport", "Bajpe airport", "Mangalore airport"],
+    body: `Mangaluru International Airport completed 75 years of civil aviation on 25 December 2026. The date marks the landing of then Prime Minister Jawaharlal Nehru at Bajpe Aerodrome on Christmas Day in 1951. A cake was cut to mark the occasion on IndiGo flight 6E6162 from Bengaluru.
+
+The airport handled a record 2.55 million passengers in 2025-26, making it Karnataka's second busiest airport.
+
+Work on a terminal expansion of about 27,100 square metres began on 11 November. It will raise the airport's capacity to 5.2 million passengers a year by the end of 2029.
+
+Other milestones this year: the airport won the ACI award for Best Airport at Arrivals for a second year running, and reached ACI's Customer Experience Level 5. In June, Runway 24 got a Category 1 precision approach lighting system. Passengers now have DigiYatra and an UDAN Yatri Café with snacks from ₹20.
+
+Air India Express began direct flights to Ras Al Khaimah in October and resumed services to Jeddah in December.`,
+    sources: [
+      {
+        title: "Daijiworld: MIA marks 75 years on Christmas Day with record 2.55 mn footfalls",
+        url: "https://daijiworld.com/news/newsDisplay?newsID=1339945",
+      },
+      {
+        title: "Mangalore Today: Mangaluru Airport marks 75 years of civil aviation",
+        url: "https://www.mangaloretoday.com/main/Mangaluru-Airport-Marks-75-Years-of-Civil-Aviation-Records-Major-Growth-in-2026.html",
+      },
+    ],
+  },
+  {
+    slug: "alvas-christmas-2026-8000-people-350-carol-singers",
+    title: "Christmas at Alva's: nearly 8,000 people and 350 student carol singers at Vidyagiri",
+    summary:
+      "Archbishop Emeritus Bernard Moras was the chief guest at Alva's Education Foundation's Christmas celebration in Moodubidire.",
+    category: "Education",
+    date: "2026-12-23",
+    author: "Mangalore Daily Desk",
+    keywords: ["Alva's Christmas", "Moodubidire Christmas", "Alva's students"],
+    body: `Alva's Education Foundation held its Christmas 2026 celebration on Monday, 21 December, at the Mundrudegutthu K. Amarnath Shetty Auditorium at Vidyagiri, Moodubidire. Nearly 8,000 people attended.
+
+About 350 Alva's students took part in the carol singing. Around 100 were dressed as angels and 100 as elves, and about 50 students performed a live Nativity scene.
+
+The chief guest was Bernard Blasius Moras, Archbishop Emeritus of Bengaluru. Foundation chairman Dr M. Mohan Alva welcomed the gathering, and Louis J. Pinto, president of Mannd Sobann, was honoured.
+
+Former MLA K. Abhayachandra Jain, entrepreneur Baroda Shashidhar Shetty, and trustees Vivek Alva and Dr Vinay Alva also attended.
+
+Big campus events like this are part of life for the thousands of students who live in Alva's hostels.`,
+    sources: [
+      {
+        title: "Pingara: Christmas spirit comes alive at Alva's with 8,000 participants and 350 student carol singers",
+        url: "https://pingara.com/english-news/christmas-spirit-at-alvas-2026/",
+      },
+      { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
+    ],
+  },
+  {
+    slug: "dakshina-kannada-udupi-school-enrolment-drop-2026-27",
+    title: "School enrolment falls by 8,357 in Dakshina Kannada and Udupi",
+    summary:
+      "Enrolment in the two coastal districts dropped 5.27% this year. The education minister blames migration and falling birth rates.",
+    category: "Education",
+    date: "2026-12-21",
+    author: "Mangalore Daily Desk",
+    keywords: ["school enrolment Dakshina Kannada", "Udupi schools", "SATS data"],
+    body: `School enrolment in Dakshina Kannada and Udupi districts fell by 8,357 students this academic year, according to data from the state's Student Achievement Tracking System (SATS).
+
+The two districts together had 1,50,107 students enrolled in 2026-27, down from 1,58,464 in 2025-26, a fall of 5.27%.
+
+Udupi's enrolment fell from 1,02,424 to 97,413. Primary enrolment fell from 85,203 to 80,031, while high school enrolment rose slightly, from 17,221 to 17,382.
+
+Dakshina Kannada's enrolment fell from 56,040 to 52,694. Primary enrolment fell from 39,380 to 36,154, and high school from 16,660 to 16,540.
+
+The two districts have 2,763 primary and high schools: 1,718 government, 453 aided and 592 unaided. School Education Minister Madhu Bangarappa said the fall was mainly because of migration and falling birth rates.`,
+    sources: [
+      {
+        title: "Daijiworld: Coastal Karnataka sees 8,357 drop in school enrolment in Dakshina Kannada, Udupi",
+        url: "https://daijiworld.com/news/newsDisplay?newsID=1338524",
+      },
+    ],
+  },
   {
     slug: "alvas-schools-hostels-moodubidire-guide-for-parents",
     title: "Alva's schools and hostels in Moodubidire: one of Karnataka's biggest residential campuses",
@@ -33,6 +247,14 @@ export const news: NewsPost[] = [
     category: "Education",
     date: "2026-12-24",
     author: "Mangalore Daily Desk",
+    keywords: [
+      "best residential school in Karnataka",
+      "school with hostel in Karnataka",
+      "Alva's School Moodubidire",
+      "Alva's hostel",
+      "residential PU college Mangalore",
+      "CBSE residential school Dakshina Kannada",
+    ],
     body: `Families looking for a residential school in coastal Karnataka often start with Alva's Education Foundation in Moodubidire, about 35 km from Mangaluru. Students can live and study on the same campus from kindergarten through to Class 12, and then go on to a degree or professional course without changing towns.
 
 Alva's runs several schools at Vivekanandanagara, Puthige, near Moodubidire. There is a kindergarten, English medium primary, higher primary and high schools, Kannada medium higher primary and high schools, and Alva's ICSE school. Alva's Central School, which is affiliated to CBSE, New Delhi, opened in 2018. Parents can choose the medium and board that suits their child while keeping them on the same campus.
@@ -41,7 +263,7 @@ The hostels are one of the main reasons families from other districts send their
 
 The PU hostels have a medical unit with resident doctors and a rest room for students who fall ill. Water, electricity and hot water are available round the clock. There is a stationery shop and canteen, daily housekeeping, paid laundry, and an in-house salon. The schools also list hostel facilities for their students.
 
-Alva's students did well on the sports field this year. Alva's School won 74 medals and set 15 records at the Dakshina Kannada district athletics meet in October. In November, it became the Karnataka state under-17 athletics champion with 26 medals, and 12 of its athletes were picked for the national school meet. Alva's College won the Mangalore University athletics title for the 24th time.
+Alva's students did well on the sports field this year. Alva's School won 74 medals and set 15 records at the Dakshina Kannada district athletics meet in October. In November, it became the Karnataka state under-17 athletics champion with 26 medals, and 12 of its athletes were picked for the national school meet. Alva's College won the Mangalore University athletics title for the 24th time, and in December Alva's PU teams won the state ball badminton double title for the 21st time. The foundation has also launched its own community radio station, Radio Alva's 88.4 FM.
 
 The foundation says more than 3 lakh students have studied with it across more than 300 programmes. Students also get a stage at the foundation's own festivals. At Vidyarthisiri on 8 January 2027, an Alva's Central School student will preside over the students' literary conference.
 
@@ -55,6 +277,33 @@ Admission rules, fees and hostel charges change every year, and the figures on t
       },
       { title: "Alva's Education Foundation official website", url: "https://alvas.org/" },
     ],
+    faq: [
+      {
+        question: "Does Alva's in Moodubidire have hostel facilities?",
+        answer:
+          "Yes. Alva's Pre-University College lists 6,521 hostel places for boys and 4,588 for girls, with a warden on every floor, a mess and kitchen in each hostel, a medical unit with resident doctors, and round-the-clock water, power and hot water. Alva's schools also list hostel facilities.",
+      },
+      {
+        question: "Which boards and mediums do Alva's schools offer?",
+        answer:
+          "Alva's runs English medium and Kannada medium schools, an ICSE school, and Alva's Central School, which is affiliated to CBSE, New Delhi. There is also a kindergarten.",
+      },
+      {
+        question: "Is Alva's a good residential school in Karnataka?",
+        answer:
+          "Alva's is one of the largest residential education campuses in Karnataka, with schools, a PU college and degree and professional colleges on one campus. Its students won the Karnataka state under-17 athletics title in 2026. Parents should visit the campus and compare fees, results and hostel rules before choosing.",
+      },
+      {
+        question: "Where is Alva's School and how far is it from Mangaluru?",
+        answer:
+          "Alva's schools are at Vivekanandanagara, Puthige, near Moodubidire in Dakshina Kannada district, about 35 km from Mangaluru.",
+      },
+      {
+        question: "How do I contact Alva's for admission?",
+        answer:
+          "Call the Alva's schools office on 77602 72525 or email ao-schools@alvas.org. For the foundation, call 08258-238104 or email info@alvas.org.",
+      },
+    ]
   },
   {
     slug: "alvas-2026-year-in-review",

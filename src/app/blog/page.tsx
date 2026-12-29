@@ -5,7 +5,8 @@ import PostCard from "@/components/PostCard";
 import { getAllNews } from "@/lib/news";
 
 export const metadata: Metadata = {
-  title: "Latest News",
+  title: "Latest Mangalore & Udupi News",
+  alternates: { canonical: "/blog" },
   description:
     "The latest news, events and updates from Mangalore and Dakshina Kannada.",
 };

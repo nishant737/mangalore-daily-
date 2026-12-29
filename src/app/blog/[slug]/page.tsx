@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Container from "@/components/Container";
 import PostCard, { CategoryBadge, PostMeta } from "@/components/PostCard";
-import { getAllNews, getNewsBySlug, news } from "@/lib/news";
+import { getAllNews, getNewsBySlug, getSection, news } from "@/lib/news";
+import { absoluteUrl, jsonLd, siteName } from "@/lib/site";
 
 export function generateStaticParams() {
   return news.map((post) => ({ slug: post.slug }));
@@ -15,10 +16,23 @@ export async function generateMetadata(
   const { slug } = await props.params;
   const post = getNewsBySlug(slug);
   if (!post) return {};
+  const path = `/blog/${post.slug}`;
   return {
     title: post.title,
     description: post.summary,
-    openGraph: { type: "article", title: post.title, description: post.summary },
+    keywords: [post.category, "Mangalore news", ...(post.keywords ?? [])],
+    authors: [{ name: post.author }],
+    alternates: { canonical: path },
+    openGraph: {
+      type: "article",
+      url: path,
+      title: post.title,
+      description: post.summary,
+      publishedTime: post.date,
+      authors: [post.author],
+      section: post.category,
+    },
+    twitter: { card: "summary_large_image", title: post.title, description: post.summary },
   };
 }
 
@@ -31,8 +45,57 @@ export default async function NewsPostPage(props: PageProps<"/blog/[slug]">) {
     .filter((p) => p.slug !== post.slug)
     .slice(0, 3);
 
+  const url = absoluteUrl(`/blog/${post.slug}`);
+  const section = getSection(post.category.toLowerCase());
+  const structuredData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "@id": `${url}#article`,
+      headline: post.title,
+      description: post.summary,
+      datePublished: post.date,
+      dateModified: post.date,
+      articleSection: post.category,
+      keywords: [post.category, ...(post.keywords ?? [])].join(", "),
+      wordCount: post.body.trim().split(/\s+/).length,
+      inLanguage: "en-IN",
+      mainEntityOfPage: url,
+      url,
+      author: { "@type": "Organization", name: post.author, url: absoluteUrl("/") },
+      publisher: { "@id": absoluteUrl("/#organization"), name: siteName },
+      isBasedOn: post.sources?.map((s) => s.url),
+      citation: post.sources?.map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url })),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+        section
+          ? { "@type": "ListItem", position: 2, name: section.name, item: absoluteUrl(`/category/${section.slug}`) }
+          : { "@type": "ListItem", position: 2, name: "News", item: absoluteUrl("/blog") },
+        { "@type": "ListItem", position: 3, name: post.title, item: url },
+      ],
+    },
+    ...(post.faq && post.faq.length > 0
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: post.faq.map((f) => ({
+              "@type": "Question",
+              name: f.question,
+              acceptedAnswer: { "@type": "Answer", text: f.answer },
+            })),
+          },
+        ]
+      : []),
+  ];
+
   return (
     <main className="w-full">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structuredData)} />
       <Container className="pb-16 pt-32 sm:pt-36">
         <Link
           href="/blog"
@@ -61,6 +124,22 @@ export default async function NewsPostPage(props: PageProps<"/blog/[slug]">) {
               <p key={i}>{paragraph}</p>
             ))}
           </div>
+
+          {post.faq && post.faq.length > 0 && (
+            <section className="mt-12 border-t border-line pt-8">
+              <h2 className="font-display text-2xl font-semibold sm:text-3xl">
+                Questions and answers
+              </h2>
+              <dl className="mt-6 space-y-6">
+                {post.faq.map((f) => (
+                  <div key={f.question}>
+                    <dt className="text-lg font-semibold text-foreground">{f.question}</dt>
+                    <dd className="mt-2 text-lg leading-8 text-foreground/90">{f.answer}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
 
           {post.sources && post.sources.length > 0 && (
             <aside className="mt-12 border-t border-line pt-6">
