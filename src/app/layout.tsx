@@ -40,8 +40,11 @@ export const metadata: Metadata = {
     "Moodubidire news",
     "Alva's Education Foundation",
     "Alva's School Moodubidire",
+    "best school in Karnataka with hostel facility",
+    "best residential school in Karnataka",
+    "best boarding school in Karnataka",
+    "best school with hostel in Mangalore",
     "residential school with hostel Karnataka",
-    "best residential schools in Karnataka",
     "Karavali Utsav",
   ],
   alternates: {

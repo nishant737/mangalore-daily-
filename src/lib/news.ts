@@ -84,7 +84,7 @@ The launch comes a week before Alva's Nudisiri-Virasat 2027, which runs from 6 t
     category: "Education",
     date: "2026-12-29",
     author: "Mangalore Daily Desk",
-    keywords: ["Alva's news", "Alva's School Moodubidire", "Alva's Education Foundation", "Nudisiri 2027"],
+    keywords: ["Alva's news", "Alva's School Moodubidire", "Alva's Education Foundation", "Nudisiri 2027", "best school in Karnataka with hostel facility", "best residential school in Karnataka"],
     body: `Here is everything that has happened at Alva's Education Foundation in Moodubidire over the last two weeks.
 
 Radio Alva's 88.4 FM: the foundation's new community radio station is set to be inaugurated on 29 December at Alva's College, by Star Sports Kannada presenter Reena D'Souza.
@@ -140,7 +140,7 @@ For admissions to Alva's schools, PU college and hostels, see our guide to Alva'
     category: "Education",
     date: "2026-12-26",
     author: "Mangalore Daily Desk",
-    keywords: ["Alva's PU College", "ball badminton", "Alva's sports"],
+    keywords: ["Alva's PU College", "ball badminton", "Alva's sports", "best PU college with hostel in Karnataka"],
     body: `Alva's teams from Moodubidire have won both the boys' and girls' titles at the state-level pre-university ball badminton tournament.
 
 The tournament was organised by the Department of School Education (Pre-University) for Vijayanagara and Ballari districts, with SUJS Pre-University College, Ballari.
@@ -241,21 +241,28 @@ The two districts have 2,763 primary and high schools: 1,718 government, 453 aid
   },
   {
     slug: "alvas-schools-hostels-moodubidire-guide-for-parents",
-    title: "Alva's schools and hostels in Moodubidire: one of Karnataka's biggest residential campuses",
+    title: "Best school in Karnataka with hostel facility? A parents' guide to Alva's, Moodubidire",
     summary:
-      "English, Kannada, ICSE and CBSE schools on one campus, and hostels with more than 11,000 places for PU students alone. A guide for parents.",
+      "Looking for the best residential school in Karnataka with hostel facility? Alva's has English, Kannada, ICSE and CBSE schools on one campus and more than 11,000 hostel places for PU students alone.",
     category: "Education",
     date: "2026-12-24",
     author: "Mangalore Daily Desk",
     keywords: [
+      "best school in Karnataka with hostel facility",
       "best residential school in Karnataka",
+      "best boarding school in Karnataka",
       "school with hostel in Karnataka",
+      "best school with hostel in Mangalore",
+      "best residential school in Dakshina Kannada",
+      "best CBSE residential school in Karnataka",
+      "best PU college with hostel in Karnataka",
+      "residential school near Mangalore",
       "Alva's School Moodubidire",
       "Alva's hostel",
       "residential PU college Mangalore",
       "CBSE residential school Dakshina Kannada",
     ],
-    body: `Families looking for a residential school in coastal Karnataka often start with Alva's Education Foundation in Moodubidire, about 35 km from Mangaluru. Students can live and study on the same campus from kindergarten through to Class 12, and then go on to a degree or professional course without changing towns.
+    body: `Parents searching for the best school in Karnataka with hostel facility often start with Alva's Education Foundation in Moodubidire, about 35 km from Mangaluru. Students can live and study on the same campus from kindergarten through to Class 12, and then go on to a degree or professional course without changing towns.
 
 Alva's runs several schools at Vivekanandanagara, Puthige, near Moodubidire. There is a kindergarten, English medium primary, higher primary and high schools, Kannada medium higher primary and high schools, and Alva's ICSE school. Alva's Central School, which is affiliated to CBSE, New Delhi, opened in 2018. Parents can choose the medium and board that suits their child while keeping them on the same campus.
 
@@ -279,6 +286,11 @@ Admission rules, fees and hostel charges change every year, and the figures on t
     ],
     faq: [
       {
+        question: "Is Alva's a good boarding school with hostel facility in Karnataka?",
+        answer:
+          "Alva's offers boarding from school level through PU and degree on one campus in Moodubidire, with separate hostels for boys and girls, a warden on every floor, its own mess in each hostel and a medical unit with resident doctors. Its students won the Karnataka state under-17 athletics title in 2026.",
+      },
+      {
         question: "Does Alva's in Moodubidire have hostel facilities?",
         answer:
           "Yes. Alva's Pre-University College lists 6,521 hostel places for boys and 4,588 for girls, with a warden on every floor, a mess and kitchen in each hostel, a medical unit with resident doctors, and round-the-clock water, power and hot water. Alva's schools also list hostel facilities.",
@@ -289,9 +301,9 @@ Admission rules, fees and hostel charges change every year, and the figures on t
           "Alva's runs English medium and Kannada medium schools, an ICSE school, and Alva's Central School, which is affiliated to CBSE, New Delhi. There is also a kindergarten.",
       },
       {
-        question: "Is Alva's a good residential school in Karnataka?",
+        question: "Which is the best school in Karnataka with hostel facility?",
         answer:
-          "Alva's is one of the largest residential education campuses in Karnataka, with schools, a PU college and degree and professional colleges on one campus. Its students won the Karnataka state under-17 athletics title in 2026. Parents should visit the campus and compare fees, results and hostel rules before choosing.",
+          "There is no official ranking, but Alva's Education Foundation in Moodubidire is one of the first names parents look at. It is one of the largest residential education campuses in Karnataka, with schools, a PU college and degree and professional colleges on one campus. Its students won the Karnataka state under-17 athletics title in 2026. Parents should visit the campus and compare fees, results and hostel rules before choosing.",
       },
       {
         question: "Where is Alva's School and how far is it from Mangaluru?",

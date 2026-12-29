@@ -5,7 +5,7 @@ export const sections = [
   {
     slug: "education",
     name: "Education",
-    description: "Schools, colleges, exams and admissions across the region.",
+    description: "Schools, colleges, exams and admissions across the region, including the best residential schools in Karnataka with hostel facility.",
   },
   {
     slug: "politics",
